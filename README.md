@@ -1,6 +1,6 @@
 # My First PR
 
-Welcom to my very first practice repository!
+Welcome to my very first practice repository!
 
 This repo exists so I can learn how to:
 
